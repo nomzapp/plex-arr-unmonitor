@@ -1,0 +1,1 @@
+{"bind_address":"127.0.0.1","movie_library":"","plex_token":"PASTE_YOUR_PLEX_TOKEN","plex_url":"http://localhost:32400","radarr_api_key":"PASTE_FROM_RADARR_Settings_General_Security_API_Key","radarr_url":"http://localhost:7878","sonarr_api_key":"PASTE_FROM_SONARR_Settings_General_Security_API_Key","sonarr_url":"http://localhost:8989","webhook_port":12000}
