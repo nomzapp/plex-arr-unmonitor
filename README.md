@@ -33,6 +33,18 @@ Two layers, sharing one `config.json`:
    
    Both are **dry-run by default**; pass `--live` to apply.
 
+## Without Plex Pass
+
+Only layer 1 needs Plex Pass — webhooks are a Pass feature, and
+without it the listener simply never receives anything.
+
+The cleanup scripts (layer 2) work fine without Pass: they read
+Plex's local API with your token and use the Radarr/Sonarr API keys,
+none of which check for Pass. If you don't have Pass, skip the
+listener and schedule the cleanups **hourly** instead of nightly —
+watched items then get unmonitored within the hour, and you delete
+files after the next sweep.
+
 ## Files
 
 | File | Purpose |
